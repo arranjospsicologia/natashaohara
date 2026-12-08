@@ -222,7 +222,7 @@ document.addEventListener('click', function(e) {
     if (!link) return;
     const href = link.getAttribute('href');
 
-    if (href.includes('wa.me') || href.includes('buff-links.netlify.app/natasha/agendar')) {
+    if (href.includes('wa.me') || href.includes('/natasha/agendar')) {
         trackLinkClick('whatsapp_click', link);
     } else if (href.includes('instagram.com')) {
         trackLinkClick('instagram_click', link);
